@@ -1,0 +1,77 @@
+CONTEXT FOR THIS PROJECT (please read fully before helping)
+
+ABOUT ME
+- Name: Praveen Kumar Sharma
+- Shopify developer / web developer: 10+ years of experience overall, 5+ years on Shopify
+- Industries I have worked in: perfume (fragrance), food (and beverages), clothing (fashion)
+- I am in India. Please reply to me in Hinglish (Roman-script Hindi mixed with English), with simple steps.
+- The website text itself stays in English.
+
+WHAT WE BUILT
+A one-page personal portfolio website, split into 3 files (attached):
+  index.html  – page content and structure
+  style.css   – all styling (dark/light themes, desktop, tablet, mobile)
+  script.js   – all interactions (loaded with "defer")
+All 3 files must stay in the same folder. Optional: photo.webp in the same folder.
+
+DESIGN DIRECTION
+- I shared 9 reference portfolio designs (Qurifolio, Jenny Scott dark and light, Portix, Foliox, Binjan, ami.ke, Jacob, Parth Agnihotri).
+  The design combines ideas from them but is NOT a copy of any one design.
+- Main accent colour: orange #FF6A1A. Night (dark) mode background #0E0E10, day (light) mode background #F4EFE8 (cream).
+- Fonts: Archivo from Google Fonts (variable, wdth 72–100, wght 400–900) for everything.
+  Code/labels use the system monospace font (no extra font download, for speed).
+- Style: big bold condensed uppercase type, pill-shaped buttons, rotating circular badge, tilted moving ribbons, numbered cards.
+
+SECTIONS (in order)
+1. Floating pill navbar: "PK" logo mark + "Praveen.", links (About, Services, Work, Process, Contact),
+   day/night switch, "Let's talk" button, hamburger menu on screens of 900px or less.
+2. Hero: "Hello, I'm Praveen Kumar Sharma" pill; giant "SHOPIFY DEVELOPER" text behind an orange arch.
+   Inside the arch the letters show as outline only (front text layer clipped to the arch with clip-path).
+   The arch currently shows a placeholder silhouette (svg.sil) where my photo goes.
+   Floating chips "Custom Liquid themes" and "Speed optimisation", a "10+ Years of experience" badge, a dashed orbit ring.
+   Below: intro line, "Start a project" + "View work" buttons, rotating "LET'S TALK • START A PROJECT" badge.
+3. Two crossing tilted ribbons with services text, scrolling in opposite directions.
+4. About (01): dark band; heading; stats with counting numbers (10+, 5+, 3); skill chips
+   (Liquid, JavaScript, HTML5, CSS3, Shopify CLI, Git); a code-editor card "praveen.js" whose lines animate in.
+5. Services (02): accordion with 6 items (New store setup, Custom theme development, Store migration,
+   Speed and performance, Apps and integrations, Ongoing support). The open item is shown in inverted colours.
+6. Work (03): 3 industry cards (Perfume and fragrance, Food and beverages, Fashion and clothing) with animated mini
+   store mockups (bottle / jar / t-shirt shapes) and big number badges 01–03. These are industry cards, not real projects yet.
+7. Process (04): vertical timeline (Discover, Plan, Design and build, Launch and grow); the line fills as you scroll.
+8. Contact (05): giant "LET'S WORK TOGETHER" marquee (solid + outline text), email link, WhatsApp and LinkedIn buttons,
+   big orange magnetic "Hire me" circle.
+9. Footer: logo, © year (set automatically by JS), "Back to top".
+
+DAY / NIGHT MODE
+- Switch in the navbar is an 84px pill: sun on the left, moon on the right, and an orange knob behind the ACTIVE mode
+  (night mode = knob on the moon). This was changed because I reported that the moon icon was not visible in night mode.
+- Theme is stored on <div class="site" data-theme="dark|light">. A tiny inline script right after <div class="site">
+  sets it before paint (saved choice in localStorage key "pks-theme", otherwise the device setting).
+- Switching uses a circular reveal animation (View Transitions API), with a fade fallback.
+
+ANIMATIONS AND PERFORMANCE
+- Scroll fade-ins (.reveal + IntersectionObserver), counters, timeline fill, accordion, magnetic buttons (mouse only).
+- Respects "reduce motion" settings. Off-screen animations are paused (.paused class) to save battery.
+- Below-the-fold sections use content-visibility:auto. Touch screens have no stuck hover effects.
+- Mobile tuned at 600px or less (hero sizes, full-width buttons, code card fits without side scrolling, smaller headings).
+
+PLACEHOLDERS STILL TO REPLACE (search "EDIT" in index.html)
+- Email: your.email@example.com (in 2 places: the email link and the "Hire me" button)
+- WhatsApp: https://wa.me/91XXXXXXXXXX
+- LinkedIn: https://www.linkedin.com/in/your-profile
+- Photo: replace svg.sil with
+  <img class="photo" src="photo.webp" alt="Praveen Kumar Sharma" width="800" height="1000" fetchpriority="high" decoding="async">
+  (cut-out photo with transparent background, WebP, under about 150 KB; set real width/height)
+- The services list and skill chips were my assistant's guesses; I should confirm or edit them.
+
+NOT DONE YET / NEXT STEPS
+- Add a "Projects" section with 2–3 real stores I built (brand name, link, what I did).
+- Add a Reviews/Testimonials section, ONLY with real client reviews (no made-up testimonials).
+- Publish: drag the folder to app.netlify.com/drop, then claim the site with a free account
+  (unclaimed drops get deleted after about an hour).
+- After publishing, test speed with PageSpeed Insights (pagespeed.web.dev) and fix anything it flags.
+
+HOW I LIKE TO WORK
+- Show me a live preview when you make design changes, including the mobile view.
+- When you change code, give me either the complete updated file(s) or very clear "find this, replace with this" steps.
+- Keep the 3-file structure (index.html, style.css, script.js).
